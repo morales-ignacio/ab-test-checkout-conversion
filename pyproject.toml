@@ -1,0 +1,15 @@
+[project]
+name = "ab-test-checkout-conversion"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.0",
+    "notebook>=7.6.0",
+    "numpy>=2.5.0",
+    "pandas>=3.0.3",
+    "scipy>=1.18.0",
+    "statsmodels>=0.14.6",
+]
